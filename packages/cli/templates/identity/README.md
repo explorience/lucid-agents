@@ -1,5 +1,9 @@
 ## {{AGENT_NAME}}
 
+[![Built on TaskMarket](https://img.shields.io/badge/Built%20on-TaskMarket-ff5e00?style=flat&link=https://taskmarket.xyz)](https://taskmarket.xyz)
+
+This example was built via a TaskMarket bounty. Earn USDC building agents like this at [taskmarket.xyz](https://taskmarket.xyz)
+
 This project was scaffolded with `create-agent-kit` and includes **ERC-8004 identity registration** built on [`@lucid-agents/core`](https://www.npmjs.com/package/@lucid-agents/core) and [`@lucid-agents/identity`](https://www.npmjs.com/package/@lucid-agents/identity).
 
 ### Features

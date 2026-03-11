@@ -1,5 +1,9 @@
 ## Trading Data Agent
 
+[![Built on TaskMarket](https://img.shields.io/badge/Built%20on-TaskMarket-ff5e00?style=flat&link=https://taskmarket.xyz)](https://taskmarket.xyz)
+
+This example was built via a TaskMarket bounty. Earn USDC building agents like this at [taskmarket.xyz](https://taskmarket.xyz)
+
 This agent provides mock trading data via priced entrypoints. Other agents can buy this data using A2A (Agent-to-Agent) calls with x402 payments.
 
 ### Quick Start

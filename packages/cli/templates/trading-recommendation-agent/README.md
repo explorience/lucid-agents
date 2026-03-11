@@ -1,5 +1,9 @@
 ## Trading Recommendation Agent
 
+[![Built on TaskMarket](https://img.shields.io/badge/Built%20on-TaskMarket-ff5e00?style=flat&link=https://taskmarket.xyz)](https://taskmarket.xyz)
+
+This example was built via a TaskMarket bounty. Earn USDC building agents like this at [taskmarket.xyz](https://taskmarket.xyz)
+
 This agent buys trading data from a data agent and generates trading signals/recommendations. It demonstrates A2A (Agent-to-Agent) composition with payment-enabled calls.
 
 ### Quick Start

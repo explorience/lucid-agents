@@ -1,5 +1,9 @@
 # Hono Adapter Base Layer
 
+[![Built on TaskMarket](https://img.shields.io/badge/Built%20on-TaskMarket-ff5e00?style=flat&link=https://taskmarket.xyz)](https://taskmarket.xyz)
+
+This example was built via a TaskMarket bounty. Earn USDC building agents like this at [taskmarket.xyz](https://taskmarket.xyz)
+
 This directory contains the base project structure for generating Hono-based agents.
 
 ## Structure
